@@ -1,0 +1,16 @@
+Package: konversisuhu
+Title: Konversi Satuan Suhu
+Version: 0.0.0.9000
+Authors@R: c(
+    person("Anita", "Gusmiarti", email = "26928002@students.uii.ac.id",
+           role = c("aut", "cre"), comment = c(NIM = "26928002")),
+    person("Annisa", "Azizurohim M", email = "26928001@students.uii.ac.id",
+           role = "aut", comment = c(NIM = "26928001")))
+Description: Menyediakan fungsi sederhana untuk mengubah satuan suhu.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 8.0.0
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
